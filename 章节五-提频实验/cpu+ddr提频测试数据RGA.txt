@@ -1,0 +1,346 @@
+4KNV12->640X640RGB 原始
+03-09 07:19:42.245 20416 20416 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=26429 us
+03-09 07:19:42.262 20416 20416 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=17257 us
+03-09 07:19:42.278 20416 20416 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=16184 us
+03-09 07:19:42.304 20416 20416 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=25655 us
+03-09 07:19:42.331 20416 20416 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=26298 us
+03-09 07:19:42.356 20416 20416 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=25435 us
+03-09 07:19:42.383 20416 20416 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=26831 us
+03-09 07:19:42.410 20416 20416 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=27074 us
+03-09 07:19:42.431 20416 20416 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=20076 us
+03-09 07:19:42.455 20416 20416 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=24295 us
+03-09 07:19:42.480 20416 20416 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=25073 us
+03-09 07:19:42.505 20416 20416 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=24231 us
+03-09 07:19:42.527 20416 20416 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=22227 us
+03-09 07:19:42.550 20416 20416 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=22773 us
+03-09 07:19:42.574 20416 20416 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=23716 us
+03-09 07:19:42.594 20416 20416 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=20060 us
+03-09 07:19:42.620 20416 20416 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=24903 us
+03-09 07:19:42.641 20416 20416 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=21236 us
+03-09 07:19:42.662 20416 20416 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=20954 us
+03-09 07:19:42.688 20416 20416 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=25639 us
+
+
+CPU提
+03-09 07:22:50.243 25187 25187 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=18355 us
+03-09 07:22:50.263 25187 25187 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=19803 us
+03-09 07:22:50.280 25187 25187 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=17781 us
+03-09 07:22:50.294 25187 25187 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=13473 us
+03-09 07:22:50.306 25187 25187 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=12262 us
+03-09 07:22:50.319 25187 25187 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=12461 us
+03-09 07:22:50.331 25187 25187 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=12648 us
+03-09 07:22:50.344 25187 25187 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=12667 us
+03-09 07:22:50.365 25187 25187 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=20357 us
+03-09 07:22:50.378 25187 25187 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=13396 us
+03-09 07:22:50.391 25187 25187 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=13340 us
+03-09 07:22:50.405 25187 25187 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=13623 us
+03-09 07:22:50.431 25187 25187 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=25718 us
+03-09 07:22:50.444 25187 25187 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=12837 us
+03-09 07:22:50.457 25187 25187 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=12796 us
+03-09 07:22:50.470 25187 25187 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=13095 us
+03-09 07:22:50.483 25187 25187 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=12750 us
+03-09 07:22:50.501 25187 25187 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=18162 us
+03-09 07:22:50.517 25187 25187 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=15955 us
+03-09 07:22:50.533 25187 25187 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=15839 us
+
+
+
+
+CPU提频+DDR提
+03-09 07:23:28.830 26171 26171 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=12724 us
+03-09 07:23:28.844 26171 26171 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=13300 us
+03-09 07:23:28.856 26171 26171 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=12467 us
+03-09 07:23:28.869 26171 26171 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=12398 us
+03-09 07:23:28.881 26171 26171 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=12396 us
+03-09 07:23:28.893 26171 26171 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=12395 us
+03-09 07:23:28.906 26171 26171 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=12374 us
+03-09 07:23:28.918 26171 26171 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=12363 us
+03-09 07:23:28.931 26171 26171 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=12369 us
+03-09 07:23:28.943 26171 26171 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=12363 us
+03-09 07:23:28.955 26171 26171 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=12376 us
+03-09 07:23:28.968 26171 26171 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=12368 us
+03-09 07:23:28.980 26171 26171 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=12442 us
+03-09 07:23:28.994 26171 26171 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=13239 us
+03-09 07:23:29.006 26171 26171 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=12562 us
+03-09 07:23:29.019 26171 26171 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=12456 us
+03-09 07:23:29.031 26171 26171 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=12432 us
+03-09 07:23:29.044 26171 26171 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=12413 us
+03-09 07:23:29.056 26171 26171 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=12390 us
+03-09 07:23:29.069 26171 26171 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=12384 us
+
+
+
+DDR提
+
+03-09 07:24:20.995 27557 27557 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=12862 us
+03-09 07:24:21.009 27557 27557 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=13568 us
+03-09 07:24:21.022 27557 27557 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=13063 us
+03-09 07:24:21.038 27557 27557 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=15827 us
+03-09 07:24:21.055 27557 27557 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=16710 us
+03-09 07:24:21.070 27557 27557 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=15203 us
+03-09 07:24:21.083 27557 27557 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=12939 us
+03-09 07:24:21.099 27557 27557 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=16524 us
+03-09 07:24:21.114 27557 27557 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=14206 us
+03-09 07:24:21.133 27557 27557 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=19557 us
+03-09 07:24:21.148 27557 27557 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=14337 us
+03-09 07:24:21.166 27557 27557 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=18115 us
+03-09 07:24:21.185 27557 27557 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=18831 us
+03-09 07:24:21.199 27557 27557 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=14457 us
+03-09 07:24:21.219 27557 27557 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=19866 us
+03-09 07:24:21.234 27557 27557 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=14705 us
+03-09 07:24:21.250 27557 27557 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=15441 us
+03-09 07:24:21.267 27557 27557 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=17207 us
+03-09 07:24:21.283 27557 27557 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=15726 us
+03-09 07:24:21.299 27557 27557 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=16416 us
+
+
+
+
+
+1080NV12 -> 640X640RGB 原始
+03-09 07:29:11.798  2689  2689 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=4253 us
+03-09 07:29:11.802  2689  2689 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=4036 us
+03-09 07:29:11.806  2689  2689 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=3901 us
+03-09 07:29:11.810  2689  2689 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=3916 us
+03-09 07:29:11.814  2689  2689 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=4017 us
+03-09 07:29:11.821  2689  2689 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=6851 us
+03-09 07:29:11.825  2689  2689 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=4538 us
+03-09 07:29:11.830  2689  2689 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=4465 us
+03-09 07:29:11.835  2689  2689 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=4711 us
+03-09 07:29:11.840  2689  2689 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=4967 us
+03-09 07:29:11.845  2689  2689 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=5070 us
+03-09 07:29:11.850  2689  2689 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=5288 us
+03-09 07:29:11.856  2689  2689 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=5279 us
+03-09 07:29:11.861  2689  2689 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=4990 us
+03-09 07:29:11.866  2689  2689 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=4837 us
+03-09 07:29:11.871  2689  2689 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=4927 us
+03-09 07:29:11.876  2689  2689 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=5099 us
+03-09 07:29:11.881  2689  2689 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=5253 us
+03-09 07:29:11.887  2689  2689 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=5760 us
+03-09 07:29:11.893  2689  2689 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=5830 us
+
+1080NV12 -> 640X640RGB 提CPU
+03-09 07:29:56.058  3821  3821 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=3923 us
+03-09 07:29:56.062  3821  3821 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=3622 us
+03-09 07:29:56.065  3821  3821 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=3472 us
+03-09 07:29:56.069  3821  3821 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=3583 us
+03-09 07:29:56.072  3821  3821 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=3464 us
+03-09 07:29:56.076  3821  3821 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=3474 us
+03-09 07:29:56.079  3821  3821 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=3367 us
+03-09 07:29:56.083  3821  3821 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=3695 us
+03-09 07:29:56.087  3821  3821 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=3660 us
+03-09 07:29:56.091  3821  3821 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=3676 us
+03-09 07:29:56.094  3821  3821 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=3689 us
+03-09 07:29:56.098  3821  3821 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=3744 us
+03-09 07:29:56.102  3821  3821 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=3676 us
+03-09 07:29:56.105  3821  3821 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=3463 us
+03-09 07:29:56.109  3821  3821 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=3334 us
+03-09 07:29:56.112  3821  3821 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=3352 us
+03-09 07:29:56.116  3821  3821 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=3359 us
+03-09 07:29:56.119  3821  3821 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=3377 us
+03-09 07:29:56.122  3821  3821 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=3361 us
+03-09 07:29:56.126  3821  3821 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=3359 us
+03-09 07:29:56.129  3821  3821 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=3349 us
+
+
+1080-》640x640 提CPU+提DDR
+03-09 07:30:26.689  4633  4633 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=2928 us
+03-09 07:30:26.692  4633  4633 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=2966 us
+03-09 07:30:26.695  4633  4633 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=2766 us
+03-09 07:30:26.698  4633  4633 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=2781 us
+03-09 07:30:26.701  4633  4633 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=2744 us
+03-09 07:30:26.703  4633  4633 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=2717 us
+03-09 07:30:26.706  4633  4633 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=2704 us
+03-09 07:30:26.709  4633  4633 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=2740 us
+03-09 07:30:26.712  4633  4633 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=2675 us
+03-09 07:30:26.714  4633  4633 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=2674 us
+03-09 07:30:26.717  4633  4633 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=2681 us
+03-09 07:30:26.720  4633  4633 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=2717 us
+03-09 07:30:26.723  4633  4633 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=2712 us
+03-09 07:30:26.725  4633  4633 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=2672 us
+03-09 07:30:26.728  4633  4633 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=2672 us
+03-09 07:30:26.731  4633  4633 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=2721 us
+03-09 07:30:26.734  4633  4633 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=2713 us
+03-09 07:30:26.736  4633  4633 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=2674 us
+03-09 07:30:26.739  4633  4633 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=2689 us
+03-09 07:30:26.742  4633  4633 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=2692 us
+03-09 07:30:26.744  4633  4633 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=2664 us
+
+1080-> 640x640x 提DDR
+03-09 07:31:28.863  6204  6204 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=3633 us
+03-09 07:31:28.867  6204  6204 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=3661 us
+03-09 07:31:28.870  6204  6204 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=3485 us
+03-09 07:31:28.874  6204  6204 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=3404 us
+03-09 07:31:28.877  6204  6204 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=3413 us
+03-09 07:31:28.881  6204  6204 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=3405 us
+03-09 07:31:28.884  6204  6204 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=3443 us
+03-09 07:31:28.888  6204  6204 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=3452 us
+03-09 07:31:28.891  6204  6204 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=3426 us
+03-09 07:31:28.895  6204  6204 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=3397 us
+03-09 07:31:28.898  6204  6204 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=3371 us
+03-09 07:31:28.901  6204  6204 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=3350 us
+03-09 07:31:28.905  6204  6204 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=3349 us
+03-09 07:31:28.908  6204  6204 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=3443 us
+03-09 07:31:28.912  6204  6204 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=3405 us
+03-09 07:31:28.915  6204  6204 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=3403 us
+03-09 07:31:28.919  6204  6204 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=3363 us
+03-09 07:31:28.922  6204  6204 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=3381 us
+03-09 07:31:28.925  6204  6204 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=3424 us
+03-09 07:31:28.929  6204  6204 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=3387 us
+03-09 07:31:28.932  6204  6204 D RGVideoEncoder: [enqueueInputVideoData:1332] [ENCODER][RGA] end:cost=3477 us
+
+
+
+
+
+
+
+
+模型推理耗时：
+原始：选取第5行至第24行数据
+03-09 11:00:50.801 29491 29491 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 123209138 ns (123209 us, 123.21 ms), FPS: 8.1
+03-09 11:00:51.231 29491 29491 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 106599177 ns (106599 us, 106.60 ms), FPS: 9.4
+03-09 11:00:51.672 29491 29491 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 122200429 ns (122200 us, 122.20 ms), FPS: 8.2
+03-09 11:00:52.118 29491 29491 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 123047846 ns (123047 us, 123.05 ms), FPS: 8.1
+03-09 11:00:52.563 29491 29491 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 116914345 ns (116914 us, 116.91 ms), FPS: 8.6
+03-09 11:00:52.989 29491 29491 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 106212636 ns (106212 us, 106.21 ms), FPS: 9.4
+03-09 11:00:53.365 29491 29491 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 53709255 ns (53709 us, 53.71 ms), FPS: 18.6
+03-09 11:00:53.760 29491 29491 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 91060176 ns (91060 us, 91.06 ms), FPS: 11.0
+03-09 11:00:54.156 29491 29491 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 81244633 ns (81244 us, 81.24 ms), FPS: 12.3
+03-09 11:00:54.577 29491 29491 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 120665554 ns (120665 us, 120.67 ms), FPS: 8.3
+03-09 11:00:55.012 29491 29491 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 115535928 ns (115535 us, 115.53 ms), FPS: 8.7
+03-09 11:00:55.465 29491 29491 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 127633638 ns (127633 us, 127.63 ms), FPS: 7.8
+03-09 11:00:55.889 29491 29491 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 103832761 ns (103832 us, 103.83 ms), FPS: 9.6
+03-09 11:00:56.327 29491 29491 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 116551762 ns (116551 us, 116.55 ms), FPS: 8.6
+03-09 11:00:56.775 29491 29491 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 122232096 ns (122232 us, 122.23 ms), FPS: 8.2
+03-09 11:00:57.221 29491 29491 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 121505137 ns (121505 us, 121.50 ms), FPS: 8.2
+03-09 11:00:57.687 29491 29491 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 120129596 ns (120129 us, 120.13 ms), FPS: 8.3
+03-09 11:00:58.138 29491 29491 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 110398095 ns (110398 us, 110.40 ms), FPS: 9.1
+03-09 11:00:58.542 29491 29491 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 76006591 ns (76006 us, 76.01 ms), FPS: 13.2
+03-09 11:00:58.928 29491 29491 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 79333050 ns (79333 us, 79.33 ms), FPS: 12.6
+03-09 11:00:59.368 29491 29491 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 117139636 ns (117139 us, 117.14 ms), FPS: 8.5
+03-09 11:00:59.796 29491 29491 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 105944552 ns (105944 us, 105.94 ms), FPS: 9.4
+03-09 11:01:00.239 29491 29491 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 115416845 ns (115416 us, 115.42 ms), FPS: 8.7
+03-09 11:01:00.678 29491 29491 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 115289761 ns (115289 us, 115.29 ms), FPS: 8.7
+03-09 11:01:01.098 29491 29491 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 98189344 ns (98189 us, 98.19 ms), FPS: 10.2
+03-09 11:01:01.538 29491 29491 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 115060720 ns (115060 us, 115.06 ms), FPS: 8.7
+03-09 11:01:02.000 29491 29491 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 124281388 ns (124281 us, 124.28 ms), FPS: 8.0
+03-09 11:01:02.445 29491 29491 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 124960138 ns (124960 us, 124.96 ms), FPS: 8.0
+03-09 11:01:02.898 29491 29491 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 110970345 ns (110970 us, 110.97 ms), FPS: 9.0
+03-09 11:01:03.327 29491 29491 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 62647381 ns (62647 us, 62.65 ms), FPS: 16.0
+03-09 11:01:03.706 29491 29491 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 70701757 ns (70701 us, 70.70 ms), FPS: 14.1
+03-09 11:01:04.093 29491 29491 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 86227383 ns (86227 us, 86.23 ms), FPS: 11.6
+03-09 11:01:04.556 29491 29491 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 124176679 ns (124176 us, 124.18 ms), FPS: 8.1
+03-09 11:01:05.015 29491 29491 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 124770679 ns (124770 us, 124.77 ms), FPS: 8.0
+03-09 11:01:05.458 29491 29491 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 119385762 ns (119385 us, 119.39 ms), FPS: 8.4
+
+
+CPU+DDR提频：选取前20条
+03-09 10:59:39.923 29491 29491 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 51126546 ns (51126 us, 51.13 ms), FPS: 19.6
+03-09 10:59:40.270 29491 29491 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 51380880 ns (51380 us, 51.38 ms), FPS: 19.5
+03-09 10:59:40.616 29491 29491 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 51338005 ns (51338 us, 51.34 ms), FPS: 19.5
+03-09 10:59:40.965 29491 29491 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 52734214 ns (52734 us, 52.73 ms), FPS: 19.0
+03-09 10:59:41.313 29491 29491 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 51797089 ns (51797 us, 51.80 ms), FPS: 19.3
+03-09 10:59:41.656 29491 29491 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 48009505 ns (48009 us, 48.01 ms), FPS: 20.8
+03-09 10:59:42.005 29491 29491 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 52534422 ns (52534 us, 52.53 ms), FPS: 19.0
+03-09 10:59:42.353 29491 29491 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 51904713 ns (51904 us, 51.90 ms), FPS: 19.3
+03-09 10:59:42.699 29491 29491 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 50550214 ns (50550 us, 50.55 ms), FPS: 19.8
+03-09 10:59:43.046 29491 29491 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 50109214 ns (50109 us, 50.11 ms), FPS: 20.0
+03-09 10:59:43.422 29491 29491 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 51047213 ns (51047 us, 51.05 ms), FPS: 19.6
+03-09 10:59:43.764 29491 29491 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 44816921 ns (44816 us, 44.82 ms), FPS: 22.3
+03-09 10:59:44.112 29491 29491 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 50738922 ns (50738 us, 50.74 ms), FPS: 19.7
+03-09 10:59:44.453 29491 29491 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 43474963 ns (43474 us, 43.47 ms), FPS: 23.0
+03-09 10:59:44.801 29491 29491 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 52537630 ns (52537 us, 52.54 ms), FPS: 19.0
+03-09 10:59:45.149 29491 29491 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 51267130 ns (51267 us, 51.27 ms), FPS: 19.5
+03-09 10:59:45.496 29491 29491 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 50754963 ns (50754 us, 50.75 ms), FPS: 19.7
+03-09 10:59:45.843 29491 29491 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 51106131 ns (51106 us, 51.11 ms), FPS: 19.6
+03-09 10:59:46.189 29491 29491 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 49954047 ns (49954 us, 49.95 ms), FPS: 20.0
+03-09 10:59:46.538 29491 29491 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 52677047 ns (52677 us, 52.68 ms), FPS: 19.0
+03-09 10:59:46.888 29491 29491 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 51506588 ns (51506 us, 51.51 ms), FPS: 19.4
+03-09 10:59:47.236 29491 29491 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 52051130 ns (52051 us, 52.05 ms), FPS: 19.2
+03-09 10:59:47.584 29491 29491 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 52363797 ns (52363 us, 52.36 ms), FPS: 19.1
+03-09 10:59:47.931 29491 29491 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 50165213 ns (50165 us, 50.16 ms), FPS: 19.9
+03-09 10:59:48.276 29491 29491 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 46111629 ns (46111 us, 46.11 ms), FPS: 21.7
+03-09 10:59:48.619 29491 29491 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 43267879 ns (43267 us, 43.27 ms), FPS: 23.1
+03-09 10:59:48.958 29491 29491 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 41610338 ns (41610 us, 41.61 ms), FPS: 24.0
+03-09 10:59:49.309 29491 29491 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 52774464 ns (52774 us, 52.77 ms), FPS: 18.9
+03-09 10:59:49.656 29491 29491 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 49453838 ns (49453 us, 49.45 ms), FPS: 20.2
+03-09 10:59:50.001 29491 29491 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 48659338 ns (48659 us, 48.66 ms), FPS: 20.6
+03-09 10:59:50.351 29491 29491 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 52697172 ns (52697 us, 52.70 ms), FPS: 19.0
+03-09 10:59:50.699 29491 29491 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 52472589 ns (52472 us, 52.47 ms), FPS: 19.1
+03-09 10:59:51.046 29491 29491 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 50544380 ns (50544 us, 50.54 ms), FPS: 19.8
+
+
+
+
+DDR提频，CPU不提频，取前20条
+
+03-15 07:04:58.914 12781 12781 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 68648507 ns (68648 us, 68.65 ms), FPS: 14.6
+03-15 07:04:59.450 12781 12781 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 69152590 ns (69152 us, 69.15 ms), FPS: 14.5
+03-15 07:04:59.973 12781 12781 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 65215673 ns (65215 us, 65.22 ms), FPS: 15.3
+03-15 07:05:00.506 12781 12781 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 66996257 ns (66996 us, 67.00 ms), FPS: 14.9
+03-15 07:05:01.014 12781 12781 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 45038879 ns (45038 us, 45.04 ms), FPS: 22.2
+03-15 07:05:01.502 12781 12781 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 44378838 ns (44378 us, 44.38 ms), FPS: 22.5
+03-15 07:05:02.007 12781 12781 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 65282048 ns (65282 us, 65.28 ms), FPS: 15.3
+03-15 07:05:02.549 12781 12781 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 66626631 ns (66626 us, 66.63 ms), FPS: 15.0
+03-15 07:05:03.068 12781 12781 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 53345338 ns (53345 us, 53.34 ms), FPS: 18.7
+03-15 07:05:03.586 12781 12781 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 58927506 ns (58927 us, 58.93 ms), FPS: 17.0
+03-15 07:05:04.116 12781 12781 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 63645923 ns (63645 us, 63.65 ms), FPS: 15.7
+03-15 07:05:04.649 12781 12781 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 66069673 ns (66069 us, 66.07 ms), FPS: 15.1
+03-15 07:05:05.182 12781 12781 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 66967256 ns (66967 us, 66.97 ms), FPS: 14.9
+03-15 07:05:05.714 12781 12781 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 64532965 ns (64532 us, 64.53 ms), FPS: 15.5
+03-15 07:05:06.216 12781 12781 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 44730879 ns (44730 us, 44.73 ms), FPS: 22.4
+03-15 07:05:06.709 12781 12781 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 51429589 ns (51429 us, 51.43 ms), FPS: 19.4
+03-15 07:05:07.222 12781 12781 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 63358465 ns (63358 us, 63.36 ms), FPS: 15.8
+03-15 07:05:07.745 12781 12781 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 62612673 ns (62612 us, 62.61 ms), FPS: 16.0
+03-15 07:05:08.276 12781 12781 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 66347507 ns (66347 us, 66.35 ms), FPS: 15.1
+03-15 07:05:08.807 12781 12781 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 62620589 ns (62620 us, 62.62 ms), FPS: 16.0
+03-15 07:05:09.332 12781 12781 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 65922799 ns (65922 us, 65.92 ms), FPS: 15.2
+03-15 07:05:09.872 12781 12781 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 73341049 ns (73341 us, 73.34 ms), FPS: 13.6
+03-15 07:05:10.392 12781 12781 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 57318631 ns (57318 us, 57.32 ms), FPS: 17.4
+03-15 07:05:10.902 12781 12781 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 46406213 ns (46406 us, 46.41 ms), FPS: 21.5
+03-15 07:05:11.393 12781 12781 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 44857171 ns (44857 us, 44.86 ms), FPS: 22.3
+03-15 07:05:11.905 12781 12781 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 70868673 ns (70868 us, 70.87 ms), FPS: 14.1
+03-15 07:05:12.432 12781 12781 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 63257798 ns (63257 us, 63.26 ms), FPS: 15.8
+03-15 07:05:12.955 12781 12781 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 63716173 ns (63716 us, 63.72 ms), FPS: 15.7
+03-15 07:05:13.483 12781 12781 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 68050799 ns (68050 us, 68.05 ms), FPS: 14.7
+03-15 07:05:14.019 12781 12781 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 73214507 ns (73214 us, 73.21 ms), FPS: 13.7
+03-15 07:05:14.551 12781 12781 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 68360674 ns (68360 us, 68.36 ms), FPS: 14.6
+
+
+
+CPU提频，DDR不提频，取前20条
+03-15 07:06:06.545 14372 14372 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 67023840 ns (67023 us, 67.02 ms), FPS: 14.9
+03-15 07:06:07.084 14372 14372 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 94267843 ns (94267 us, 94.27 ms), FPS: 10.6
+03-15 07:06:07.618 14372 14372 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 90127634 ns (90127 us, 90.13 ms), FPS: 11.1
+03-15 07:06:08.152 14372 14372 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 90002509 ns (90002 us, 90.00 ms), FPS: 11.1
+03-15 07:06:08.689 14372 14372 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 94451885 ns (94451 us, 94.45 ms), FPS: 10.6
+03-15 07:06:09.228 14372 14372 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 95454926 ns (95454 us, 95.45 ms), FPS: 10.5
+03-15 07:06:09.768 14372 14372 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 89026301 ns (89026 us, 89.03 ms), FPS: 11.2
+03-15 07:06:10.307 14372 14372 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 79805549 ns (79805 us, 79.81 ms), FPS: 12.5
+03-15 07:06:10.849 14372 14372 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 96647551 ns (96647 us, 96.65 ms), FPS: 10.3
+03-15 07:06:11.386 14372 14372 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 81231799 ns (81231 us, 81.23 ms), FPS: 12.3
+03-15 07:06:11.915 14372 14372 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 84865967 ns (84865 us, 84.86 ms), FPS: 11.8
+03-15 07:06:12.466 14372 14372 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 94969302 ns (94969 us, 94.97 ms), FPS: 10.5
+03-15 07:06:13.000 14372 14372 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 88545051 ns (88545 us, 88.55 ms), FPS: 11.3
+03-15 07:06:13.538 14372 14372 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 94551635 ns (94551 us, 94.55 ms), FPS: 10.6
+03-15 07:06:14.081 14372 14372 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 94029551 ns (94029 us, 94.03 ms), FPS: 10.6
+03-15 07:06:14.614 14372 14372 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 88872301 ns (88872 us, 88.87 ms), FPS: 11.3
+03-15 07:06:15.151 14372 14372 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 94540551 ns (94540 us, 94.54 ms), FPS: 10.6
+03-15 07:06:15.682 14372 14372 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 84322300 ns (84322 us, 84.32 ms), FPS: 11.9
+03-15 07:06:16.221 14372 14372 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 91268343 ns (91268 us, 91.27 ms), FPS: 11.0
+03-15 07:06:16.760 14372 14372 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 88259217 ns (88259 us, 88.26 ms), FPS: 11.3
+03-15 07:06:17.304 14372 14372 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 95395426 ns (95395 us, 95.39 ms), FPS: 10.5
+03-15 07:06:17.838 14372 14372 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 89863676 ns (89863 us, 89.86 ms), FPS: 11.1
+03-15 07:06:18.377 14372 14372 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 94797801 ns (94797 us, 94.80 ms), FPS: 10.5
+03-15 07:06:18.919 14372 14372 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 96374260 ns (96374 us, 96.37 ms), FPS: 10.4
+03-15 07:06:19.448 14372 14372 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 82825175 ns (82825 us, 82.83 ms), FPS: 12.1
+03-15 07:06:19.983 14372 14372 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 91984967 ns (91984 us, 91.98 ms), FPS: 10.9
+03-15 07:06:20.518 14372 14372 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 88864425 ns (88864 us, 88.86 ms), FPS: 11.3
+03-15 07:06:21.035 14372 14372 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 66615507 ns (66615 us, 66.61 ms), FPS: 15.0
+03-15 07:06:21.561 14372 14372 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 69600715 ns (69600 us, 69.60 ms), FPS: 14.4
+03-15 07:06:22.101 14372 14372 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 94418635 ns (94418 us, 94.42 ms), FPS: 10.6
+03-15 07:06:22.649 14372 14372 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 94493592 ns (94493 us, 94.49 ms), FPS: 10.6
+03-15 07:06:23.182 14372 14372 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 89165425 ns (89165 us, 89.17 ms), FPS: 11.2
+03-15 07:06:23.721 14372 14372 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 94604717 ns (94604 us, 94.60 ms), FPS: 10.6
+03-15 07:06:24.261 14372 14372 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 89399634 ns (89399 us, 89.40 ms), FPS: 11.2

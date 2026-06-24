@@ -1,0 +1,110 @@
+yolov10s:
+03-11 06:15:23.253  7797  7797 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 84102676 ns (84102 us, 84.10 ms), FPS: 11.9
+03-11 06:15:23.781  7797  7797 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 83870217 ns (83870 us, 83.87 ms), FPS: 11.9
+03-11 06:15:24.307  7797  7797 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 83745091 ns (83745 us, 83.75 ms), FPS: 11.9
+03-11 06:15:24.831  7797  7797 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 80045299 ns (80045 us, 80.05 ms), FPS: 12.5
+03-11 06:15:25.358  7797  7797 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 83744509 ns (83744 us, 83.74 ms), FPS: 11.9
+03-11 06:15:25.889  7797  7797 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 84819300 ns (84819 us, 84.82 ms), FPS: 11.8
+03-11 06:15:26.410  7797  7797 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 76216591 ns (76216 us, 76.22 ms), FPS: 13.1
+03-11 06:15:26.937  7797  7797 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 83251009 ns (83251 us, 83.25 ms), FPS: 12.0
+03-11 06:15:27.465  7797  7797 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 83820342 ns (83820 us, 83.82 ms), FPS: 11.9
+03-11 06:15:27.991  7797  7797 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 82973925 ns (82973 us, 82.97 ms), FPS: 12.1
+03-11 06:15:28.518  7797  7797 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 83720009 ns (83720 us, 83.72 ms), FPS: 11.9
+03-11 06:15:29.046  7797  7797 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 83986884 ns (83986 us, 83.99 ms), FPS: 11.9
+03-11 06:15:29.572  7797  7797 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 82813217 ns (82813 us, 82.81 ms), FPS: 12.1
+03-11 06:15:30.099  7797  7797 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 83262384 ns (83262 us, 83.26 ms), FPS: 12.0
+03-11 06:15:30.627  7797  7797 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 83898800 ns (83898 us, 83.90 ms), FPS: 11.9
+03-11 06:15:31.151  7797  7797 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 79255758 ns (79255 us, 79.25 ms), FPS: 12.6
+03-11 06:15:31.687  7797  7797 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 82055175 ns (82055 us, 82.06 ms), FPS: 12.2
+03-11 06:15:32.215  7797  7797 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 83911050 ns (83911 us, 83.91 ms), FPS: 11.9
+03-11 06:15:32.742  7797  7797 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 83758216 ns (83758 us, 83.76 ms), FPS: 11.9
+03-11 06:15:33.269  7797  7797 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 83482884 ns (83482 us, 83.48 ms), FPS: 12.0
+03-11 06:15:33.797  7797  7797 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 84090134 ns (84090 us, 84.09 ms), FPS: 11.9
+03-11 06:15:34.323  7797  7797 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 82915008 ns (82915 us, 82.92 ms), FPS: 12.1
+03-11 06:15:34.850  7797  7797 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 83750633 ns (83750 us, 83.75 ms), FPS: 11.9
+03-11 06:15:35.378  7797  7797 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 83055300 ns (83055 us, 83.06 ms), FPS: 12.0
+03-11 06:15:35.907  7797  7797 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 84211175 ns (84211 us, 84.21 ms), FPS: 11.9
+03-11 06:15:36.444  7797  7797 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 84217300 ns (84217 us, 84.22 ms), FPS: 11.9
+03-11 06:15:36.973  7797  7797 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 83330341 ns (83330 us, 83.33 ms), FPS: 12.0
+03-11 06:15:37.500  7797  7797 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 83342300 ns (83342 us, 83.34 ms), FPS: 12.0
+03-11 06:15:38.028  7797  7797 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 83252175 ns (83252 us, 83.25 ms), FPS: 12.0
+03-11 06:15:38.556  7797  7797 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 84110258 ns (84110 us, 84.11 ms), FPS: 11.9
+03-11 06:15:39.083  7797  7797 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 83277550 ns (83277 us, 83.28 ms), FPS: 12.0
+03-11 06:15:39.611  7797  7797 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 83899383 ns (83899 us, 83.90 ms), FPS: 11.9
+取前20个数据算均值
+前20条RKNN推理时间的平均值为 82.84 ms，对应的平均帧率为 12.07 FPS。
+
+
+
+yolov10n:
+03-11 06:15:47.060  8323  8323 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 53636922 ns (53636 us, 53.64 ms), FPS: 18.6
+03-11 06:15:47.555  8323  8323 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 52107130 ns (52107 us, 52.11 ms), FPS: 19.2
+03-11 06:15:48.052  8323  8323 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 53404464 ns (53404 us, 53.40 ms), FPS: 18.7
+03-11 06:15:48.548  8323  8323 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 53392505 ns (53392 us, 53.39 ms), FPS: 18.7
+03-11 06:15:49.045  8323  8323 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 53149838 ns (53149 us, 53.15 ms), FPS: 18.8
+03-11 06:15:49.542  8323  8323 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 53096755 ns (53096 us, 53.10 ms), FPS: 18.8
+03-11 06:15:50.036  8323  8323 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 52686672 ns (52686 us, 52.69 ms), FPS: 19.0
+03-11 06:15:50.533  8323  8323 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 52959672 ns (52959 us, 52.96 ms), FPS: 18.9
+03-11 06:15:51.020  8323  8323 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 42201546 ns (42201 us, 42.20 ms), FPS: 23.7
+03-11 06:15:51.516  8323  8323 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 50319505 ns (50319 us, 50.32 ms), FPS: 19.9
+03-11 06:15:52.012  8323  8323 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 52825213 ns (52825 us, 52.83 ms), FPS: 18.9
+03-11 06:15:52.509  8323  8323 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 52744422 ns (52744 us, 52.74 ms), FPS: 19.0
+03-11 06:15:53.006  8323  8323 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 53221005 ns (53221 us, 53.22 ms), FPS: 18.8
+03-11 06:15:53.501  8323  8323 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 52212714 ns (52212 us, 52.21 ms), FPS: 19.2
+03-11 06:15:53.997  8323  8323 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 52558339 ns (52558 us, 52.56 ms), FPS: 19.0
+03-11 06:15:54.494  8323  8323 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 52702130 ns (52702 us, 52.70 ms), FPS: 19.0
+03-11 06:15:54.989  8323  8323 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 51908506 ns (51908 us, 51.91 ms), FPS: 19.3
+03-11 06:15:55.487  8323  8323 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 53010714 ns (53010 us, 53.01 ms), FPS: 18.9
+03-11 06:15:55.986  8323  8323 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 52051130 ns (52051 us, 52.05 ms), FPS: 19.2
+03-11 06:15:56.489  8323  8323 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 52639130 ns (52639 us, 52.64 ms), FPS: 19.0
+03-11 06:15:56.985  8323  8323 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 51736422 ns (51736 us, 51.74 ms), FPS: 19.3
+03-11 06:15:57.483  8323  8323 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 53437713 ns (53437 us, 53.44 ms), FPS: 18.7
+03-11 06:15:57.979  8323  8323 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 53170839 ns (53170 us, 53.17 ms), FPS: 18.8
+03-11 06:15:58.477  8323  8323 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 53463089 ns (53463 us, 53.46 ms), FPS: 18.7
+03-11 06:15:58.973  8323  8323 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 53097338 ns (53097 us, 53.10 ms), FPS: 18.8
+03-11 06:15:59.470  8323  8323 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 52699213 ns (52699 us, 52.70 ms), FPS: 19.0
+03-11 06:15:59.967  8323  8323 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 52951797 ns (52951 us, 52.95 ms), FPS: 18.9
+03-11 06:16:00.463  8323  8323 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 51641922 ns (51641 us, 51.64 ms), FPS: 19.4
+03-11 06:16:00.952  8323  8323 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 42272130 ns (42272 us, 42.27 ms), FPS: 23.7
+03-11 06:16:01.450  8323  8323 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 53279047 ns (53279 us, 53.28 ms), FPS: 18.8
+03-11 06:16:01.947  8323  8323 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 52071255 ns (52071 us, 52.07 ms), FPS: 19.2
+取前20个数据算均值
+前20条RKNN推理时间的平均值为 52.88 ms，对应的平均帧率为 18.91 FPS。
+
+
+yolov10m:
+03-11 09:58:00.773 24306 24306 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 156141432 ns (156141 us, 156.14 ms), FPS: 6.4
+03-11 09:58:01.371 24306 24306 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 155490141 ns (155490 us, 155.49 ms), FPS: 6.4
+03-11 09:58:01.971 24306 24306 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 157027808 ns (157027 us, 157.03 ms), FPS: 6.4
+03-11 09:58:02.570 24306 24306 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 156008140 ns (156008 us, 156.01 ms), FPS: 6.4
+03-11 09:58:03.168 24306 24306 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 156354057 ns (156354 us, 156.35 ms), FPS: 6.4
+03-11 09:58:03.768 24306 24306 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 156913182 ns (156913 us, 156.91 ms), FPS: 6.4
+03-11 09:58:04.367 24306 24306 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 155464765 ns (155464 us, 155.46 ms), FPS: 6.4
+03-11 09:58:04.975 24306 24306 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 161516849 ns (161516 us, 161.52 ms), FPS: 6.2
+03-11 09:58:05.577 24306 24306 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 156652724 ns (156652 us, 156.65 ms), FPS: 6.4
+03-11 09:58:06.184 24306 24306 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 156426391 ns (156426 us, 156.43 ms), FPS: 6.4
+03-11 09:58:06.782 24306 24306 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 155971683 ns (155971 us, 155.97 ms), FPS: 6.4
+03-11 09:58:07.381 24306 24306 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 155963515 ns (155963 us, 155.96 ms), FPS: 6.4
+03-11 09:58:07.981 24306 24306 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 156698515 ns (156698 us, 156.70 ms), FPS: 6.4
+03-11 09:58:08.581 24306 24306 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 156077558 ns (156077 us, 156.08 ms), FPS: 6.4
+03-11 09:58:09.180 24306 24306 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 156167683 ns (156167 us, 156.17 ms), FPS: 6.4
+03-11 09:58:09.781 24306 24306 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 157503808 ns (157503 us, 157.50 ms), FPS: 6.3
+03-11 09:58:10.395 24306 24306 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 153685599 ns (153685 us, 153.69 ms), FPS: 6.5
+03-11 09:58:11.003 24306 24306 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 156070265 ns (156070 us, 156.07 ms), FPS: 6.4
+03-11 09:58:11.603 24306 24306 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 154301599 ns (154301 us, 154.30 ms), FPS: 6.5
+03-11 09:58:12.202 24306 24306 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 156269766 ns (156269 us, 156.27 ms), FPS: 6.4
+03-11 09:58:12.824 24306 24306 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 157232557 ns (157232 us, 157.23 ms), FPS: 6.4
+03-11 09:58:13.424 24306 24306 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 156364849 ns (156364 us, 156.36 ms), FPS: 6.4
+03-11 09:58:14.023 24306 24306 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 155877182 ns (155877 us, 155.88 ms), FPS: 6.4
+03-11 09:58:14.622 24306 24306 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 156246140 ns (156246 us, 156.25 ms), FPS: 6.4
+03-11 09:58:15.220 24306 24306 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 151450849 ns (151450 us, 151.45 ms), FPS: 6.6
+03-11 09:58:15.829 24306 24306 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 155563932 ns (155563 us, 155.56 ms), FPS: 6.4
+03-11 09:58:16.430 24306 24306 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 157143307 ns (157143 us, 157.14 ms), FPS: 6.4
+03-11 09:58:17.030 24306 24306 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 156757141 ns (156757 us, 156.76 ms), FPS: 6.4
+03-11 09:58:17.629 24306 24306 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 156665849 ns (156665 us, 156.66 ms), FPS: 6.4
+03-11 09:58:18.229 24306 24306 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 156200058 ns (156200 us, 156.20 ms), FPS: 6.4
+03-11 09:58:18.829 24306 24306 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 157127266 ns (157127 us, 157.13 ms), FPS: 6.4
+03-11 09:58:19.418 24306 24306 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 146127640 ns (146127 us, 146.13 ms), FPS: 6.8
+03-11 09:58:20.023 24306 24306 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 159686932 ns (159686 us, 159.69 ms), FPS: 6.3
+03-11 09:58:20.629 24306 24306 I zzj     : [inference_yolov10_model:437] [RKNN][TIME] rknn_run cost: 151483223 ns (151483 us, 151.48 ms), FPS: 6.6取前20个数据算均值
+前20条RKNN推理时间的平均值为156.335 ms，对应的平均帧率约为 6.40 FPS

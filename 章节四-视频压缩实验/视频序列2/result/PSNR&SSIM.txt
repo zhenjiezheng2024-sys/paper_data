@@ -1,0 +1,83 @@
+CBR-1	34.23	37.02	0.9508	0.9653	4.98
+
+
+CBR2
+Saved result to: out_250_frame_00250.jpg
+
+========== no ROI Overall Quality Report ==========
+Video size: 1920x1080
+Analysis mode: Y-Only
+Frames matched: 250
+Frames pending (original): 0
+Frames pending (encoded): 0
+
+----- PSNR Results -----
+Average PSNR (MSE-based): 34.00 dB
+Average PSNR (frame-based): 34.07 dB
+Min PSNR: 32.27 dB
+Max PSNR: 36.24 dB
+
+----- SSIM Results -----
+Average SSIM: 0.9443
+Min SSIM: 0.9259
+Max SSIM: 0.9601
+
+Quality rating (based on SSIM): Good quality
+==========================================
+
+========== no ROI Quality Analysis (Combined) ==========
+Frames with ROI: 245
+Average ROI area ratio: 2.87%
+
+----- PSNR Comparison (Frame Average) -----
+ROI PSNR:         31.38 dB
+Non-ROI PSNR:     34.18 dB
+Global PSNR:      34.07 dB
+ROI Improvement:  +-2.80 dB
+
+----- SSIM Comparison (Frame Average) -----
+ROI SSIM:         0.9199
+Non-ROI SSIM:     0.9450
+Global SSIM:      0.9443
+ROI Improvement:  +-0.0251
+
+==========================================
+
+========== ROI Overall Quality Report ==========
+Video size: 1920x1080
+Analysis mode: Y-Only
+Frames matched: 250
+Frames pending (original): 0
+Frames pending (encoded): 0
+
+----- PSNR Results -----
+Average PSNR (MSE-based): 32.67 dB
+Average PSNR (frame-based): 32.71 dB
+Min PSNR: 31.66 dB
+Max PSNR: 34.49 dB
+
+----- SSIM Results -----
+Average SSIM: 0.9298
+Min SSIM: 0.9168
+Max SSIM: 0.9467
+
+Quality rating (based on SSIM): Good quality
+==========================================
+
+========== ROI Quality Analysis (Combined) ==========
+Frames with ROI: 245
+Average ROI area ratio: 2.87%
+
+----- PSNR Comparison (Frame Average) -----
+ROI PSNR:         39.34 dB
+Non-ROI PSNR:     32.61 dB
+Global PSNR:      32.71 dB
+ROI Improvement:  +6.73 dB
+
+----- SSIM Comparison (Frame Average) -----
+ROI SSIM:         0.9792
+Non-ROI SSIM:     0.9283
+Global SSIM:      0.9298
+ROI Improvement:  +0.0509
+
+==========================================
